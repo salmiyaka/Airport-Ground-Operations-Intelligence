@@ -1,0 +1,5 @@
+Delay_Category,Total_Flights,Percentage
+On Time / Early,3598959,62.984843563397185
+Minor Delay,1103462,19.311523540044046
+Moderate Delay,690784,12.08930754034646
+Severe Delay,320803,5.614325356212311
